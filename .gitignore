@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local data and generated results
+data/
+artifacts/
+models/
+results/
+outputs/
+
+# Trained model files
+*.pkl
+*.joblib
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# macOS files
+.DS_Store

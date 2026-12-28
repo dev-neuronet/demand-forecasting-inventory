@@ -10,11 +10,20 @@ planning and demand prediction.
 My internship project received the
 Best Internship Project Award.
 
+
+
 ## Explore the Project
 
 - [Project Case Study](https://dev-neuronet.github.io/forecasting.html)
 - [Interactive Forecasting Demo](https://dev-neuronet.github.io/forecast-demo.html)
+- [Jupyter Notebook](notebooks/demand_forecasting_inventory.ipynb)
 
+The notebook demonstrates forecasting, rolling
+validation, model selection and inventory
+segmentation using synthetic weekly demand data.
+
+It can be run in Google Colab or Jupyter Notebook
+without downloading any external datasets.
 ## Project Objectives
 
 - Understand different patterns of product demand.
